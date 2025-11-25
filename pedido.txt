@@ -1,0 +1,54 @@
+                                                                                                                            14/11/2025 13:39:27
+211 - consultar pedido de compra                             tipo: simplificado 1                                                   page 1 of 1
+                                   razao social carlos miguel de souza e cia ltda-me
+                                   cnpj cliente: 03.229.033/0001-28                           inscricao estadual: 10541595533
+                                   endereco                                                                                             numero
+                                   rua 6b                                                                                                   01
+                                   bairro                                 cep     cidade:                      uf:         telefone:
+                                   sao joao operario                    35687003   serro                       mg          985765518
+                                   e-mail: compras.supercarlos@gmail.com
+
+dados do pedido de compra:
+filial no pedido    tipo pedido    unidade   dt.emissao dt.faturamento     dt.entrega     condicao pagamento   no.negociacao       tipo frete
+   1    51322      entrada normal   venda    13/11/2025    13/11/2025      13/11/2025              21                 0                cif
+   
+dados do fornecedor:                                                  cnpj do forn.       insc. estadual   telefone         fax:
+    2808     baas brasil ltda.                                      60.607.015/0455-51    12.442.899-2     (92) 3321-8400
+endereco:                                     numero bairro:                        cep         cidade                        uf
+r mato do sul                                 172 flores                            35772000     serro                        mg
+
+ codigo        codigo ean                              descricao                     qtde      emb.          preco                vlr. total
+ 14642         7891000307120             pao de forma nuvempan 800g           48,000000 un              5,240000             251,52
+ 214206                                  queijo mucarela fatiado bellalactea  48,000000 un              3,250000             156,00
+ 214210        7891000300503             arroz branco primograo tipo 1        48,000000 cx              3,250000             156,00
+ 224217        7891000307083             feijao carioca ourobento 1kg         52,000000 cx              2,910000             151,32
+ 221367        7891000029329             macarrao spaghetti massaviva         60,000000 un            14,700000              882,00
+ 225848                                  molho de tomate sugovita temperado   48,000000 cx              7,450000             357,60
+ 6235          7891000251454             oleo de soja cozinhafacil            80,000000 cx              5,720000             457,60
+ 231133        7891000285800             acucar cristal docuratto             112,000000 un              7,790000             872,48
+ 86757         7891000249871             cafe torrado e moido aromaforte      48,000000 un            19,200000              921,60
+ 79070         7891000251539             coxas de frango frescas cong. granplume
+                                                                              48,000000 cx            21,640000            1.038,72
+ 230114        7891000251430             carne moida primeboi                 6,000000 un            15,740000                94,44
+ 227820        7891000285848             ovos brancos campoluz                24,000000 un            12,140000              291,36
+ 219508                                  bananas docelandia                   240,000000 un             9,500000           2.280,00
+ 217890        7891000250174             leite integral lactopuro             1.060,000000 un            15,650000              939,00
+ 227817        7891000283745             macas vermelhas argentinas exportacao 
+                                                                     pomardourado       un
+                                                                      tipo A  27,000000               8,370000             225,99
+ 1816          7891000518540             tomates frescos verdesol un          72,000000 un            19,200000            1.382,40
+ 9379          7891000097694             alface americana freshleaf un        60,000000 un            45,250000            2.715,00
+ 18240         7891000026182             iogurte natural integromilk 450ml    90,000000 un            18,170000            1.635,30
+ 224135                                  manteiga com sal goldcream           480,000000 un              4,950000           2.376,00
+ 230111        7891000049891             sabao em po brilhomax concentrado    6,000000 cx            15,740000                94,44
+ 222276        7891000582008             detergente liquido limpex neutro     270,000000 un              2,070000             558,90
+
+ qt. itens          21
+
+                                                                                                                            total da nf
+                                                                                                                            r$17.837,67
+
+
+                - ao faturar a nota fiscal, enviar uma copia para o e-mail: agendamento.supercarlos@gmail.com
+                  recebimento de mercadoria nos horarios de 08:00 as 12:00 e 13:00 as 17:00 segunda a sexta.
+                                      enviar o e-mail acima para solicitar o agendamento.
